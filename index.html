@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Namaz Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🕌 Daily Namaz Tracker</h1>
+
+        <ul>
+            <li>
+                Fajr
+                <button onclick="markDone(0)">Done</button>
+                <span id="status0">❌</span>
+            </li>
+            <li>
+                Zuhr
+                <button onclick="markDone(1)">Done</button>
+                <span id="status1">❌</span>
+            </li>
+            <li>
+                Asr
+                <button onclick="markDone(2)">Done</button>
+                <span id="status2">❌</span>
+            </li>
+            <li>
+                Maghrib
+                <button onclick="markDone(3)">Done</button>
+                <span id="status3">❌</span>
+            </li>
+            <li>
+                Isha
+                <button onclick="markDone(4)">Done</button>
+                <span id="status4">❌</span>
+            </li>
+        </ul>
+
+        <button class="reset" onclick="resetNamaz()">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
